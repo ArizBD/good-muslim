@@ -1,0 +1,6 @@
+{
+  "name": "GOOD MUSLIM!",
+  "description": "A comprehensive digital companion for Muslims featuring localized prayer times, Hijri calendar, and a digital Tasbih counter.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
